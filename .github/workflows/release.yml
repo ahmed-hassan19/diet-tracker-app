@@ -68,7 +68,7 @@ jobs:
           peeled="$(git rev-parse "refs/tags/${GITHUB_REF_NAME}^{commit}")"
           test "$peeled" = "$(git rev-parse origin/main)" || {
             echo "::error::tag commit $peeled is not origin/main $(git rev-parse origin/main)"; exit 1; }
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
         with:
           node-version: 24
           cache: npm

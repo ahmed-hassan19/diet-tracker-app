@@ -62,8 +62,8 @@ be overwritten, while raw recovery export and delete remain available.
 
 ## Setup
 
-Requirements: Node.js 22, Java for the Firestore emulator, Firebase CLI access,
-and a browser supported by Playwright.
+Use Node.js 24.x (at least 24.15.0) or 26.x. You also need JDK 25 for the
+Firestore emulator, Firebase CLI access and a browser supported by Playwright.
 
 ```sh
 npm install

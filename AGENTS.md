@@ -37,8 +37,9 @@ a service worker or relax HTML/JavaScript `no-store` headers.
 
 ## Development and verification
 
-Run commands from the repository root. `npm install` installs development tooling
-and configures tracked Git hooks; the app itself has no runtime build step.
+Run commands from the repository root with Node.js 24.x (at least 24.15.0)
+or 26.x and JDK 25 on `PATH`. `npm install` installs development tooling and
+configures tracked Git hooks. The app itself has no runtime build step.
 
 - `npm run check:static`: required pre-commit gate for formatting, validation,
   unit tests, and Spark guards.
